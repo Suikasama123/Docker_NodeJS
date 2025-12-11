@@ -1,0 +1,21 @@
+{
+  "name": "nodejs-express-app",
+  "version": "1.0.0",
+  "description": "NodeJS Express Server - Sistemas Distribuidos",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["nodejs", "express", "rest", "api"],
+  "author": "CARLOS DANIEL OCHOA MOLINA",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.17.1",
+    "body-parser": "^1.19.0"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.7"
+  }
+}

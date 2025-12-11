@@ -1,0 +1,39 @@
+# Dependencias de Node.js
+**/node_modules
+node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Git
+.git/
+.gitignore
+
+# Docker
+.dockerignore
+docker-compose*.yml
+
+# Archivos temporales
+*.log
+*.tmp
+*.temp
+
+# Archivos de entorno
+.env
+.env.local
+.env.*.local
+
+# Documentación
+README.md
+docs/

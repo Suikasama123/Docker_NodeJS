@@ -1,0 +1,40 @@
+# Dependencias
+node_modules/
+**/node_modules/
+
+# Archivos de package managers
+package-lock.json
+yarn.lock
+
+# Logs
+*.log
+npm-debug.log*
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Scripts que no queremos en el repo
+deploy.sh
+test-api.sh
+
+# Documentación adicional (solo README.md)
+SUMMARY.md
+TESTING.md
+DEPLOYMENT.md
+QUICKSTART.txt
+
+# Variables de entorno
+.env
+.env.local
+.env.*.local
+
+# Archivos temporales
+*.tmp
+*.temp
